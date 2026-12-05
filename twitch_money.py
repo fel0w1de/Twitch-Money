@@ -14,10 +14,10 @@ elif lang_choice == "2" or lang_choice == "en":
 else:
     lang = "mix"
 
-release_date = datetime(2026, 11, 28)
+release_date = datetime(2026, 12, 5)
 days_passed = (datetime.now() - release_date).days
-DEV_CODE = "k9X4mP2q"
-RELEASES_URL = "https://github.com/fel0w1de/Twitch-Money/releases/tag/0.4.2"
+DEV_CODE = "v7R2nL9x"
+RELEASES_URL = "https://github.com/fel0w1de/Twitch-Money/releases/tag/0.4.3"
 
 if days_passed >= 30:
     while True:
@@ -67,10 +67,14 @@ elif lang == "en":
     msg_err_int = "Error: please enter a whole number!"
     msg_mult = "Enter the betting odds: "
     msg_err_float = "Error: please enter a valid number (odds)!"
-    msg_res_head = "--- Результаты ставки ---"
-    msg_res_tot = "Вы получите всего:"
-    msg_res_net = "Чистый выигрыш составит:"
-    msg_pts_word = "баллов"
+    #msg_res_head = "--- Результаты ставки ---"
+    #msg_res_tot = "Вы получите всего:"
+    #msg_res_net = "Чистый выигрыш составит:"
+    #msg_pts_word = "баллов"
+    msg_res_head = "--- Betting results ---"
+    msg_res_tot = "You will receive in total:"
+    msg_res_net = "The net gain will be:"
+    msg_pts_word = "points"
     msg_close = "\nPress any key to close the program..."
 else:
     msg_pts = "Введите количество поставленных баллов: "
