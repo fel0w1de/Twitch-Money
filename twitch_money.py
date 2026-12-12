@@ -14,17 +14,27 @@ elif lang_choice == "2" or lang_choice == "en":
 else:
     lang = "mix"
 
-release_date = datetime(2026, 12, 5)
+release_date = datetime(2026, 12, 12)
 days_passed = (datetime.now() - release_date).days
-DEV_CODE = "v7R2nL9x"
-RELEASES_URL = "https://github.com/fel0w1de/Twitch-Money/releases/tag/0.4.3"
+DEV_CODE = "m4T8wQ1z"
+RELEASES_URL = "https://github.com/fel0w1de/Twitch-Money/releases/tag/0.4.4"
 
-if days_passed >= 30:
+if days_passed < 0:
     while True:
         if lang == "ru":
-            ans = input("\n[!] Поддержка этой версии прекращена (прошёл 1 месяц).\nВведите '1' чтобы открыть страницу обновлений: ")
+            ans = input("\n[!] Данной версии не существует. ")
         else:
-            ans = input("\n[!] Support for this version has ended (1 month passed).\nEnter '1' to open the updates page: ")
+            ans = input("\n[!] This version does not exist. ")
+            
+        if ans == DEV_CODE:
+            break
+
+elif days_passed >= 30:
+    while True:
+        if lang == "ru":
+            ans = input("\n[!] Поддержка этой версии прекращена (прошёл 1 месяц).\nВведите '1' чтобы открыть страницу обновлений ")
+        else:
+            ans = input("\n[!] Support for this version has ended (1 month passed).\nEnter '1' to open the updates page ")
             
         if ans == "1":
             print("Открываю браузер... / Opening browser...")
@@ -94,13 +104,13 @@ while True:
     try:
         points = int(input(msg_pts))
         
-        if points > 10000:
-            print(msg_limit)
+        #if points > 10000:
+            #print(msg_limit)
             #error_count += 1
             #if error_count >= 3:
             #    print(msg_exit)
             #    sys.exit()
-            continue
+            #continue
 
         break
     except ValueError:
